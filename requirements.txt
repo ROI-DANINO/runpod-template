@@ -1,0 +1,209 @@
+# ComfyUI RunPod Template - Python Dependencies
+# Generated from pod-analysis on 2026-01-01
+# PyTorch with CUDA 12.8 support (installed separately in Dockerfile)
+# torch==2.9.1+cu128
+# torchvision==0.24.1+cu128
+# torchaudio==2.9.1+cu128
+
+# ========================================
+# ComfyUI Core Dependencies
+# ========================================
+comfyui-embedded-docs==0.3.1
+comfyui_frontend_package==1.34.9
+comfyui_workflow_templates==0.7.62
+comfyui-workflow-templates-core==0.3.54
+comfyui-workflow-templates-media-api==0.3.30
+comfyui-workflow-templates-media-image==0.3.42
+comfyui-workflow-templates-media-other==0.3.57
+comfyui-workflow-templates-media-video==0.3.21
+
+# Core ML Libraries
+numpy==2.2.6
+einops==0.8.1
+scipy==1.16.3
+transformers==4.57.3
+tokenizers==0.22.1
+sentencepiece==0.2.1
+safetensors==0.7.0
+torchsde==0.2.6
+triton==3.5.1
+
+# Image/Video Processing
+Pillow==12.0.0
+opencv-python==4.12.0.88
+opencv-python-headless==4.12.0.88
+imageio==2.37.2
+av==16.0.1
+
+# HTTP/Async
+aiohttp==3.13.2
+yarl==1.22.0
+aiofiles==24.1.0
+aiohappyeyeballs==2.6.1
+aiosignal==1.4.0
+multidict==6.7.0
+frozenlist==1.8.0
+propcache==0.4.1
+
+# Database
+alembic==1.17.2
+SQLAlchemy==2.0.45
+
+# Utilities
+pyyaml==6.0.3
+tqdm==4.67.1
+psutil==7.1.3
+packaging==25.0
+filelock==3.20.0
+fsspec==2025.12.0
+requests==2.32.5
+urllib3==2.6.2
+certifi==2025.11.12
+charset-normalizer==3.4.4
+
+# Data Validation
+pydantic==2.12.5
+pydantic_core==2.41.5
+pydantic-settings==2.12.0
+
+# Non-essential but recommended
+kornia==0.8.2
+kornia_rs==0.1.10
+spandrel==0.4.1
+
+# ========================================
+# Custom Node Dependencies
+# ========================================
+
+# ComfyUI-Manager
+GitPython==3.1.45
+PyGithub==2.8.1
+matrix-nio==0.25.2
+typer==0.20.1
+rich==14.2.0
+typing-extensions==4.15.0
+toml==0.10.2
+chardet==5.2.0
+
+# ComfyUI-Crystools
+deepdiff
+py-cpuinfo
+piexif
+pynvml
+
+# ComfyUI-JoyCaption
+huggingface-hub==0.36.0
+accelerate
+bitsandbytes
+
+# ComfyUI-KJNodes
+color-matcher==0.6.0
+matplotlib==3.10.8
+mss==10.1.0
+
+# ComfyUI-eesahesNodes
+diffusers
+
+# anynode
+openai
+scikit-learn
+google-generativeai
+chromadb
+anthropic
+
+# comfyui-hunyuanvideowrapper
+jax
+timm
+
+# comfyui-videohelpersuite
+imageio-ffmpeg
+
+# comfyui_controlnet_aux
+importlib-metadata==4.6.4
+scikit-image
+python-dateutil==2.9.0.post0
+mediapipe
+fvcore
+yapf
+omegaconf
+ftfy
+addict
+yacs
+trimesh[easy]
+albumentations
+scikit-learn
+
+# comfyui_llm_party (Major Dependencies)
+beautifulsoup4==4.14.3
+docx2txt
+langchain
+langchain_community
+langchain_text_splitters
+openpyxl
+pandas
+pytz
+xlrd
+faiss-cpu
+websocket-client==1.9.0
+streamlit
+virtualenv
+tiktoken
+transformers_stream_generator
+optimum
+pdfplumber
+wikipedia
+arxiv
+fastapi
+diskcache
+requests_toolbelt
+tabulate
+tenacity
+cpm_kernels
+pydub
+keyboard
+sounddevice
+neo4j
+soundfile
+langchain_openai
+sentence_transformers
+uvicorn
+llama_index
+html2image
+markdown
+selenium
+librosa
+ffmpeg-python
+moviepy
+html5lib
+easyocr
+feedparser
+verovio
+mdtex2html
+markdownify
+srt
+peft
+json-repair
+redis
+aisuite[all]
+fish_audio_sdk
+httpx<=0.27.2
+mcp
+qwen-vl-utils[decord]
+attrdict
+docstring_parser
+langchain_ollama
+
+# ========================================
+# Performance Optimizations
+# ========================================
+# SageAttention for RTX 5090 optimization
+# Note: Install from source or wheel compatible with CUDA 12.8 and compute capability 8.9
+# sageattention
+
+# ========================================
+# Development Tools (Optional)
+# ========================================
+ipython==9.8.0
+ipykernel==7.1.0
+jupyter==1.1.1
+jupyterlab==4.5.1

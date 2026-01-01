@@ -1,0 +1,59 @@
+# Large model files
+*.safetensors
+*.ckpt
+*.bin
+*.pth
+*.pt
+*.onnx
+*.pb
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+*.py[cod]
+*$py.class
+
+# Build artifacts
+*.log
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ComfyUI specific
+output/*
+!output/.gitkeep
+input/*
+!input/.gitkeep
+models/*
+!models/.gitkeep
+user/*
+!user/.gitkeep

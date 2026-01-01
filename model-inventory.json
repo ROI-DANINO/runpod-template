@@ -1,0 +1,366 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "created": "2026-01-01",
+    "description": "ComfyUI Model Inventory for AI Video Generation",
+    "total_size_gb": 35.7,
+    "model_count": 18
+  },
+  "models": {
+    "text_encoders": [
+      {
+        "name": "qwen_3_4b.safetensors",
+        "type": "text_encoder",
+        "category": "text_encoders",
+        "size_bytes": 7490000000,
+        "size_human": "7.49GB",
+        "source": "huggingface",
+        "url": "https://huggingface.co/Qwen/Qwen-3-4B/resolve/main/qwen_3_4b.safetensors",
+        "alternate_url": "",
+        "sha256": "",
+        "required_for": ["z-image-turbo", "video-generation"],
+        "optional": false,
+        "notes": "Qwen 3 4B text encoder - Required for Z-Image workflows"
+      }
+    ],
+    "unet": [
+      {
+        "name": "z_image_turbo_bf16.safetensors",
+        "type": "unet",
+        "category": "unet",
+        "size_bytes": 11460000000,
+        "size_human": "11.46GB",
+        "source": "custom",
+        "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/diffusion_models/z_image_turbo_bf16.safetensors",
+        "alternate_url": "",
+        "sha256": "",
+        "required_for": ["z-image-turbo", "image-generation", "video-generation"],
+        "optional": false,
+        "notes": "Z-Image Turbo UNet (BF16) - Main generation model. UPDATE URL WITH YOUR SOURCE"
+      }
+    ],
+    "model_patches": [
+      {
+        "name": "Z-Image-Turbo-Fun-Controlnet-Tile-2.1-8steps.safetensors",
+        "type": "controlnet",
+        "category": "model_patches",
+        "size_bytes": 6250000000,
+        "size_human": "6.25GB",
+        "source": "custom",
+        "url": "https://huggingface.co/alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union-2.1/resolve/main/Z-Image-Turbo-Fun-Controlnet-Tile-2.1-8steps.safetensors",
+        "alternate_url": "",
+        "sha256": "",
+        "required_for": ["controlnet-tile", "upscaling"],
+        "optional": true,
+        "notes": "ControlNet for tile-based processing. UPDATE URL WITH YOUR SOURCE"
+      },
+      {
+        "name": "Z-Image-Turbo-Fun-Controlnet-Union-2.1-8steps.safetensors",
+        "type": "controlnet",
+        "category": "model_patches",
+        "size_bytes": 6250000000,
+        "size_human": "6.25GB",
+        "source": "custom",
+        "url": "https://huggingface.co/alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union-2.1/resolve/main/Z-Image-Turbo-Fun-Controlnet-Union-2.1-8steps.safetensors",
+        "alternate_url": "",
+        "sha256": "",
+        "required_for": ["controlnet-union", "multi-control"],
+        "optional": true,
+        "notes": "ControlNet Union 2.1 8-step version. UPDATE URL WITH YOUR SOURCE"
+      },
+      {
+        "name": "Z-Image-Turbo-Fun-Controlnet-Union.safetensors",
+        "type": "controlnet",
+        "category": "model_patches",
+        "size_bytes": 2890000000,
+        "size_human": "2.89GB",
+        "source": "custom",
+        "url": "https://huggingface.co/alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union/resolve/main/Z-Image-Turbo-Fun-Controlnet-Union.safetensors",
+        "alternate_url": "",
+        "sha256": "",
+        "required_for": ["controlnet-union"],
+        "optional": true,
+        "notes": "ControlNet Union base version. UPDATE URL WITH YOUR SOURCE"
+      }
+    ],
+    "vae": [
+      {
+        "name": "ae.safetensors",
+        "type": "vae",
+        "category": "vae",
+        "size_bytes": 319770000,
+        "size_human": "319.77MB",
+        "source": "custom",
+        "url": "",
+        "alternate_url": "",
+        "sha256": "",
+        "required_for": ["z-image-turbo", "image-generation"],
+        "optional": false,
+        "notes": "Autoencoder for Z-Image. UPDATE URL WITH YOUR SOURCE"
+      },
+      {
+        "name": "vae-ft-mse-840000-ema-pruned.safetensors",
+        "type": "vae",
+        "category": "vae",
+        "size_bytes": 334643347,
+        "size_human": "334.6MB",
+        "source": "huggingface",
+        "url": "https://huggingface.co/stabilityai/sd-vae-ft-mse-original/resolve/main/vae-ft-mse-840000-ema-pruned.safetensors",
+        "alternate_url": "",
+        "sha256": "c6a580b13a5bc05a5e16e4dc8a6b9f0c88b3fb1381a58f0ae93c62e38e0c1e00",
+        "required_for": ["stable-diffusion", "general-use"],
+        "optional": true,
+        "notes": "Standard SD VAE - Good for general SD models"
+      }
+    ],
+    "loras": [
+      {
+        "name": "LYR1_z-image_v1.safetensors",
+        "type": "lora",
+        "category": "loras",
+        "size_bytes": 81150000,
+        "size_human": "81.15MB",
+        "source": "custom",
+        "url": "https://huggingface.co/Roi1212/LYR1_z-image_v1/resolve/main/LYR1_z-image_v1.safetensors",
+        "alternate_url": "",
+        "sha256": "",
+        "required_for": ["z-image-turbo"],
+        "optional": true,
+        "notes": "Z-Image LoRA adapter. UPDATE URL WITH YOUR SOURCE"
+      }
+    ],
+    "clip": [
+      {
+        "name": "clip_l.safetensors",
+        "type": "clip",
+        "category": "clip",
+        "size_bytes": 492000000,
+        "size_human": "492MB",
+        "source": "huggingface",
+        "url": "https://huggingface.co/comfyanonymous/flux_text_encoders/resolve/main/clip_l.safetensors",
+        "alternate_url": "",
+        "sha256": "",
+        "required_for": ["flux", "general-use"],
+        "optional": true,
+        "notes": "CLIP-L text encoder for Flux and SD3"
+      },
+      {
+        "name": "t5xxl_fp16.safetensors",
+        "type": "clip",
+        "category": "clip",
+        "size_bytes": 9520000000,
+        "size_human": "9.52GB",
+        "source": "huggingface",
+        "url": "https://huggingface.co/comfyanonymous/flux_text_encoders/resolve/main/t5xxl_fp16.safetensors",
+        "alternate_url": "",
+        "sha256": "",
+        "required_for": ["flux"],
+        "optional": true,
+        "notes": "T5-XXL text encoder for Flux (FP16)"
+      }
+    ],
+    "clip_vision": [
+      {
+        "name": "clip_vision_g.safetensors",
+        "type": "clip_vision",
+        "category": "clip_vision",
+        "size_bytes": 3690000000,
+        "size_human": "3.69GB",
+        "source": "huggingface",
+        "url": "https://huggingface.co/stabilityai/control-lora/resolve/main/revision/clip_vision_g.safetensors",
+        "alternate_url": "",
+        "sha256": "",
+        "required_for": ["image-prompting", "ipadapter"],
+        "optional": true,
+        "notes": "CLIP Vision G for image conditioning"
+      }
+    ],
+    "upscale_models": [
+      {
+        "name": "RealESRGAN_x4plus.pth",
+        "type": "upscaler",
+        "category": "upscale_models",
+        "size_bytes": 67040989,
+        "size_human": "67.04MB",
+        "source": "github",
+        "url": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth",
+        "alternate_url": "",
+        "sha256": "",
+        "required_for": ["upscaling"],
+        "optional": true,
+        "notes": "RealESRGAN 4x upscaler - High quality"
+      },
+      {
+        "name": "4x-UltraSharp.pth",
+        "type": "upscaler",
+        "category": "upscale_models",
+        "size_bytes": 67061725,
+        "size_human": "67.06MB",
+        "source": "direct",
+        "url": "https://huggingface.co/lokCX/4x-Ultrasharp/resolve/main/4x-UltraSharp.pth",
+        "alternate_url": "",
+        "sha256": "",
+        "required_for": ["upscaling"],
+        "optional": true,
+        "notes": "UltraSharp 4x - Sharp details"
+      }
+    ],
+    "controlnet": [
+      {
+        "name": "control_v11p_sd15_openpose.pth",
+        "type": "controlnet",
+        "category": "controlnet",
+        "size_bytes": 1450000000,
+        "size_human": "1.45GB",
+        "source": "huggingface",
+        "url": "https://huggingface.co/lllyasviel/ControlNet-v1-1/resolve/main/control_v11p_sd15_openpose.pth",
+        "alternate_url": "",
+        "sha256": "",
+        "required_for": ["pose-control", "character-animation"],
+        "optional": true,
+        "notes": "OpenPose ControlNet for SD1.5"
+      },
+      {
+        "name": "control_v11p_sd15_canny.pth",
+        "type": "controlnet",
+        "category": "controlnet",
+        "size_bytes": 1450000000,
+        "size_human": "1.45GB",
+        "source": "huggingface",
+        "url": "https://huggingface.co/lllyasviel/ControlNet-v1-1/resolve/main/control_v11p_sd15_canny.pth",
+        "alternate_url": "",
+        "sha256": "",
+        "sha256": "",
+        "required_for": ["edge-control"],
+        "optional": true,
+        "notes": "Canny edge ControlNet for SD1.5"
+      }
+    ],
+    "embeddings": [],
+    "checkpoints": []
+  },
+  "workflows": {
+    "z-image-turbo": {
+      "name": "Z-Image Turbo Workflow",
+      "description": "Fast image generation with Z-Image Turbo",
+      "required_models": [
+        "text_encoders/qwen_3_4b.safetensors",
+        "unet/z_image_turbo_bf16.safetensors",
+        "vae/ae.safetensors"
+      ],
+      "optional_models": [
+        "loras/LYR1_z-image_v1.safetensors",
+        "model_patches/Z-Image-Turbo-Fun-Controlnet-Union.safetensors"
+      ]
+    },
+    "video-generation": {
+      "name": "Video Generation with RIFE",
+      "description": "Generate and interpolate videos using RIFE",
+      "required_models": [
+        "text_encoders/qwen_3_4b.safetensors",
+        "unet/z_image_turbo_bf16.safetensors",
+        "vae/ae.safetensors"
+      ],
+      "optional_models": [
+        "upscale_models/RealESRGAN_x4plus.pth"
+      ]
+    },
+    "character-replacement": {
+      "name": "MoCha Character Replacement",
+      "description": "Replace characters in videos using MoCha",
+      "required_models": [
+        "text_encoders/qwen_3_4b.safetensors",
+        "unet/z_image_turbo_bf16.safetensors",
+        "vae/ae.safetensors"
+      ],
+      "optional_models": [
+        "controlnet/control_v11p_sd15_openpose.pth",
+        "clip_vision/clip_vision_g.safetensors"
+      ]
+    }
+  },
+  "categories": {
+    "text_encoders": {
+      "total_count": 1,
+      "total_size_gb": 7.49,
+      "required": 1,
+      "optional": 0
+    },
+    "unet": {
+      "total_count": 1,
+      "total_size_gb": 11.46,
+      "required": 1,
+      "optional": 0
+    },
+    "model_patches": {
+      "total_count": 3,
+      "total_size_gb": 15.39,
+      "required": 0,
+      "optional": 3
+    },
+    "vae": {
+      "total_count": 2,
+      "total_size_gb": 0.65,
+      "required": 1,
+      "optional": 1
+    },
+    "loras": {
+      "total_count": 1,
+      "total_size_gb": 0.08,
+      "required": 0,
+      "optional": 1
+    },
+    "clip": {
+      "total_count": 2,
+      "total_size_gb": 10.01,
+      "required": 0,
+      "optional": 2
+    },
+    "clip_vision": {
+      "total_count": 1,
+      "total_size_gb": 3.69,
+      "required": 0,
+      "optional": 1
+    },
+    "upscale_models": {
+      "total_count": 2,
+      "total_size_gb": 0.13,
+      "required": 0,
+      "optional": 2
+    },
+    "controlnet": {
+      "total_count": 2,
+      "total_size_gb": 2.90,
+      "required": 0,
+      "optional": 2
+    }
+  },
+  "download_groups": {
+    "essential": {
+      "description": "Minimum models needed for basic operation",
+      "models": [
+        "text_encoders/qwen_3_4b.safetensors",
+        "unet/z_image_turbo_bf16.safetensors",
+        "vae/ae.safetensors"
+      ],
+      "total_size_gb": 19.3
+    },
+    "recommended": {
+      "description": "Essential + commonly used optional models",
+      "models": [
+        "text_encoders/qwen_3_4b.safetensors",
+        "unet/z_image_turbo_bf16.safetensors",
+        "vae/ae.safetensors",
+        "loras/LYR1_z-image_v1.safetensors",
+        "upscale_models/RealESRGAN_x4plus.pth",
+        "model_patches/Z-Image-Turbo-Fun-Controlnet-Union.safetensors"
+      ],
+      "total_size_gb": 22.3
+    },
+    "complete": {
+      "description": "All models in inventory",
+      "models": "all",
+      "total_size_gb": 51.8
+    }
+  }
+}
